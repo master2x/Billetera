@@ -1,0 +1,31 @@
+.header {
+  background-color: #8b9b5a;
+  color: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.header .left span {
+  font-size: 1.2rem;
+}
+
+.header .right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.logout {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.4rem 0.8rem;
+  background-color: #15c023;
+  border-radius: 4px;
+}
+
+.logout:hover {
+  background-color: #19a10d;
+}

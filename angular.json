@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "Billetera-Movil": {
+    "angular_class_2": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -25,6 +25,7 @@
               }
             ],
             "styles": [
+              "src/custom-theme.scss",
               "src/styles.css"
             ]
           },
@@ -56,10 +57,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "Billetera-Movil:build:production"
+              "buildTarget": "angular_class_2:build:production"
             },
             "development": {
-              "buildTarget": "Billetera-Movil:build:development"
+              "buildTarget": "angular_class_2:build:development"
             }
           },
           "defaultConfiguration": "development"
